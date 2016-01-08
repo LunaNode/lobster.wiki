@@ -1,6 +1,6 @@
 Lobster abstracts virtual machine management to VM interfaces. These support various functions for operations like creating VMs, starting/stopping a server, and bandwidth accounting.
 
-Virtual machine interfaces are defined in lobster.cfg.json (if you are using a different configuration filename xyz.cfg, Lobster will look in xyz.cfg.json for the interface definitions). As the file extension implies, this uses a JSON file format; also, in addition to VM interfaces, it defines payment interfaces.
+Virtual machine interfaces are defined in `lobster.cfg.json` (if you are using a different configuration filename `xyz.cfg`, Lobster will look in `xyz.cfg.json` for the interface definitions). As the file extension implies, this uses a JSON file format; also, in addition to VM interfaces, it defines payment interfaces.
 
 The file looks something like this:
 
@@ -44,13 +44,13 @@ The file looks something like this:
 		]
 	}
 
-Note that JSON is very strict; if you get errors about JSON formatting, make sure that you don't have trailing commas in the end of a dictionary or list block. If you still have errors, try a JSON validator like jsonlint.com.
+Note that JSON is very strict; if you get errors about JSON formatting, make sure that you don't have trailing commas in the end of a dictionary or list block. If you still have errors, try a JSON validator like [jsonlint.com](http://jsonlint.com/).
 
 ## Supported interfaces
 
 Various VM management backends are supported via VM interfaces. Each has a different configuration method. In general Lobster tries to keep its services in one grouping in the backend (for example, a single user account or tenant).
 
-The pages below describe basic configuration of the interfaces (both on the backend and in lobster.cfg.json), and also related topics like how image identification works for the interface.
+The pages below describe basic configuration of the interfaces (both on the backend and in `lobster.cfg.json`), and also related topics like how image identification works for the interface.
 
 * [[OpenStack|VMIConfig:-OpenStack]]
 * [[SolusVM|VMIConfig:-SolusVM]]
