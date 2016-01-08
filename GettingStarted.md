@@ -10,6 +10,15 @@ Do a git clone to grab the files, or click on the "Download ZIP" button on the r
 
 See INSTALL file for more information.
 
+## MySQL
+
+Lobster uses a MySQL database. Setup the database:
+
+	CREATE DATABASE lobster;
+	GRANT ALL ON lobster.* TO 'lobster'@'localhost' IDENTIFIED BY 'LOBSTER_DB_PASSWORD';
+	use lobster;
+	source /path/to/lobster/schema.sql;
+
 ## Configuration
 
 Copy `lobster.example.cfg` to `lobster.cfg` and `lobster.example.cfg.json` to `lobster.cfg.json`. Both of these include configuration options that you will need to change.
