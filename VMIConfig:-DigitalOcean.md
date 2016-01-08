@@ -13,6 +13,6 @@ Example:
 				"type": "digitalocean",
 				"region": "tor1",
 				"api_id": "PERSONAL ACCESS TOKEN"
-			},
+			}
 
 Images are identified by the API slug.
