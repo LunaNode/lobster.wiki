@@ -52,5 +52,14 @@ Various VM management backends are supported via VM interfaces. Each has a diffe
 
 The pages below describe basic configuration of the interfaces (both on the backend and in `lobster.cfg.json`), and also related topics like how image identification works for the interface.
 
+Software:
+
 * [[OpenStack|VMIConfig:-OpenStack]]
 * [[SolusVM|VMIConfig:-SolusVM]]
+
+Providers:
+
+* [[LunaNode|VMIConfig:-LunaNode]]
+* [[DigitalOcean|VMIConfig:-DigitalOcean]]
+* [[Linode|VMIConfig:-Linode]]
+* [[Vultr|VMIConfig:-Vultr]]
