@@ -22,5 +22,5 @@ In `lobster.cfg`, at a minimum you'll need to set:
 
 `lobster.cfg.json` defines the virtual machine and payment interfaces to activate. See below for more information:
 
-## [[Virtual Machine Interface Configuration|VMIConfig]]
-## [[Payment Interface Configuration|PaymentConfig]]
+* [[Virtual Machine Interface Configuration|VMIConfig]]
+* [[Payment Interface Configuration|PaymentConfig]]
