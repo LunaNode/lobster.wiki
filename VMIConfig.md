@@ -5,6 +5,15 @@ Virtual machine interfaces are defined in `lobster.cfg.json` (if you are using a
 The file looks something like this:
 
 	{
+		"splash_routes":
+		{
+			"/": "index",
+			"/about": "about",
+			"/pricing": "pricing",
+			"/contact": "contact",
+			"/terms": "terms",
+			"/privacy": "privacy",
+		},
 		"vm":
 		[
 			{
@@ -40,6 +49,14 @@ The file looks something like this:
 				"callback_secret": "random",
 				"api_key": "123",
 				"api_secret": "abcdef"
+			}
+		],
+		"module":
+		[
+			{
+				"type": "whmcs",
+				"ip": "127.0.0.1",
+				"secret": "random"
 			}
 		]
 	}
