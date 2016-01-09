@@ -73,6 +73,7 @@ Software:
 
 * [[OpenStack|VMIConfig:-OpenStack]]
 * [[SolusVM|VMIConfig:-SolusVM]]
+* [[CloudStack (experimental)|VMIConfig:-CloudStack]]
 
 Providers:
 
